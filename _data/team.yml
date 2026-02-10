@@ -1,0 +1,28 @@
+- name: "Sin Ng"
+  role: "President"
+  bio: "Brief professional bio about their actuarial journey and goals for BASS."
+  image: "/assets/images/team/sin.png"
+  linkedin: "https://linkedin.com/in/username"
+  email: "mailto:email@baruchmail.cuny.edu"
+
+- name: "Nick Ng"
+  role: "Vice President"
+  bio: "Brief professional bio focusing on their technical interests in actuarial science."
+  image: "/assets/images/team/nick.png"
+  linkedin: "https://linkedin.com/in/username"
+  email: "mailto:email@baruchmail.cuny.edu"
+
+- name: "Sherise Chen"
+  role: "Assistant Vice-President"
+  bio: "Brief professional bio focusing on their technical interests in actuarial science."
+  image: "/assets/images/team/sherise.png"
+  linkedin: "https://linkedin.com/in/username"
+  email: "mailto:email@baruchmail.cuny.edu"
+
+
+- name: "Enming Xu"
+  role: "Secretary"
+  bio: "Brief professional bio focusing on their technical interests in actuarial science."
+  image: "/assets/images/team/enming.png"
+  linkedin: "https://linkedin.com/in/username"
+  email: "mailto:email@baruchmail.cuny.edu"

@@ -1,0 +1,20 @@
+title: Baruch Actuarial Science Society
+email: baruchactuarialsociety@gmail.com
+description: "Professional development and exam support for future actuaries at Baruch College."
+
+# Social Links - These will be used by our "Call to Action" segments later
+social:
+  whatsapp: "#"
+  discord: "#"
+  instagram: "https://www.instagram.com/baruchactuarialsociety/"
+  linkedin: "https://www.linkedin.com/company/baruch-actuarial-science-society/"
+
+# Engineering Settings
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules

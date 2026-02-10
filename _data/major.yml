@@ -1,0 +1,63 @@
+prerequisites:
+  options:
+    - id: "Option 1"
+      content: "Calculus AP Exam (BC) with a score of 4 or 5 (transfers as MTH 3010) AND (MTH 3020 OR MTH 3050*)"
+    - id: "Option 2"
+      content: "Calculus AP Exam (AB) with a score of 4 or 5 (transfers as MTH 2610) AND MTH 3010 AND (MTH 3020 OR MTH 3050*)"
+    - id: "Option 3"
+      content: "MTH 2610 AND MTH 3010 AND (MTH 3020 OR MTH 3050*)"
+    - id: "Option 4"
+      content: "MTH 2205/6/7 (Applied Calculus) AND MTH 3006 AND MTH 3030"
+    - id: "Option 5"
+      content: "MTH 2205/6/7 AND MTH 3006 AND MTH 3007 AND (MTH 3020 OR MTH 3050*)"
+    - id: "Option 6"
+      content: "MTH 2630 AND MTH 3030"
+  restriction_note: "*MTH 3050 is not open to students who completed MTH 3020, MTH 3030, MTH 3035, or their equivalent."
+
+business_classes:
+  list:
+    - code: "ACC 2101"
+      name: "Principles of Accounting"
+    - code: "ECO 1001"
+      name: "Micro-Economics"
+    - code: "ECO 1002"
+      name: "Macro-Economics"
+    - code: "FIN 3000"
+      name: "Principles of Finance"
+    - code: "FIN 3610"
+      name: "Corporate Finance"
+  waiver_note: "Students completing MTH 4120 (or MTH 3120 + MTH 4119) may waive FIN 3000 prerequisites: BUS 1000/1011, CIS 2200, and STA 2000. Consult WSAS Assoc. Dean (NVC 8-265)."
+
+major_core:
+  list:
+    - code: "MTH 3300"
+      name: "Algorithms, Computers, and Programming I"
+    - code: "MTH 4120"
+      name: "Introduction to Probability"
+    - code: "MTH 4410"
+      name: "Theory of Interest"
+  note: "Note: Students who have completed MTH 3120 cannot enroll in MTH 4120. They must satisfy the probability requirement by registering for MTH 4119 as an independent study."
+
+major_requirements_pick:
+  title: "Specialization (Choose 3 of 5)"
+  list:
+    - code: "MTH 4420"
+      name: "Actuarial Mathematics (Fall Only)"
+    - code: "MTH 4421"
+      name: "Actuarial Mathematics II (Spring Only)"
+    - code: "MTH 4451"
+      name: "Short-Term Insurance Math (Spring Only)"
+    - code: "MTH 4452"
+      name: "Short-Term Insurance Math II (Fall Only)"
+    - code: "MTH 4430"
+      name: "Mathematics of Inferential Statistics"
+
+major_electives:
+  list:
+    - "MTH 4115 - Numerical Methods for Diff Equations in Finance"
+    - "MTH 4125 - Introduction to Stochastic Processes"
+    - "MTH 4130 - Mathematics of Statistics"
+    - "MTH 4135 - Computational Methods in Probability"
+    - "MTH 4500 - Introductory Financial Mathematics"
+    - "MTH 4600 - Data Analysis and Simulation for Financial Engineers"
+    - "MTH 5500 - Stochastic Calculus for Finance"
